@@ -122,10 +122,10 @@ I am a **Master's student in Computer and Information Science and Engineering (C
   <table border="0">
     <tr>
       <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=Harsha-Karimikonda&show_icons=true&theme=tokyonight&hide_border=true&title_color=38bdf8&icon_color=818cf8&text_color=94a3b8&bg_color=0f172a" alt="GitHub Stats" width="410" />
+        <img src="https://github-stats-extended.vercel.app/api?username=Harsha-Karimikonda&show_icons=true&theme=tokyonight&hide_border=true&title_color=38bdf8&icon_color=818cf8&text_color=94a3b8&bg_color=0f172a" alt="GitHub Stats" width="410" />
       </td>
       <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harsha-Karimikonda&layout=compact&theme=tokyonight&hide_border=true&title_color=38bdf8&text_color=94a3b8&bg_color=0f172a" alt="Top Languages" width="370" />
+        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Harsha-Karimikonda&layout=compact&theme=tokyonight&hide_border=true&title_color=38bdf8&text_color=94a3b8&bg_color=0f172a" alt="Top Languages" width="370" />
       </td>
     </tr>
   </table>
@@ -136,7 +136,7 @@ I am a **Master's student in Computer and Information Science and Engineering (C
 
   <br/><br/>
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Harsha-Karimikonda&theme=tokyo-night&hide_border=true&area=true&bg_color=0F172A&color=38BDF8&line=818CF8&point=F472B6" width="100%" alt="Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Harsha-Karimikonda&theme=tokyonight" width="100%" alt="Activity and Contribution Graph" />
 </div>
 
 ---
