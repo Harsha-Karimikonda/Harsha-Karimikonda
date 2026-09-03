@@ -35,7 +35,7 @@
 
 ### 👨‍💻 About Me
 
-I am a **Master's student in Computer and Information Science and Engineering (CISE) at the University of Florida (UF)** and a former **Associate Data Scientist at Gramener (SPi Technologies)**. My passion lies at the intersection of **Software Engineering**, **Distributed Systems**, and **Machine Learning Systems**—building scalable backends, high-throughput model serving engines, and production-ready AI pipelines.
+I am a **Master's student in Computer and Information Science and Engineering (CISE) at the University of Florida (UF)** and a former **Associate Data Scientist at Gramener (Straive)**. My passion lies at the intersection of **Software Engineering**, **Distributed Systems**, and **Machine Learning Systems**—building scalable backends, high-throughput model serving engines, and production-ready AI pipelines.
 
 - 🎓 **Education:** 
   - **MS in Computer Science**, University of Florida (UF) 
