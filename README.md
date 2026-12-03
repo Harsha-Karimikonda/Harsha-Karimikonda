@@ -1,34 +1,39 @@
 # Harsha Karimikonda
 
-I’m an MS student in Computer Science at the University of Florida and a former Associate Data Scientist at Gramener (Straive). I build model serving systems and study how scheduling, memory layout, and GPU communication affect performance.
+**ML Systems & Software Engineer**
+
+I build model-serving systems and measure how scheduling, memory layout, and GPU communication affect inference performance. I’m pursuing an MS in Computer Science at the University of Florida. Previously, as an Associate Data Scientist at Gramener (Straive), I designed ML system architectures, automated deployment pipelines, and worked on scaling concurrent inference services.
+
+**Available for Summer 2027 internships** in ML systems, software engineering, and infrastructure.
 
 [Portfolio](https://harsha-karimikonda.github.io/) · [LinkedIn](https://www.linkedin.com/in/harsha-karimikonda-602a47214/) · [MLThings newsletter](https://mlthings.beehiiv.com/) · [Email](mailto:harshakarimikonda22@gmail.com)
 
 ## Featured projects
 
-### [Rust LLM Serving Engine](https://github.com/Harsha-Karimikonda/mini-serve-rs)
+### [Rust LLM Serving Engine (RLSE)](https://github.com/Harsha-Karimikonda/mini-serve-rs)
 
-An LLM inference server built with Rust, Axum, and Candle. It serves Qwen models on CPU, Apple Metal, and NVIDIA CUDA, with iteration-level continuous batching, prefix caching, and token streaming. The repository includes Prometheus telemetry and [A100 validation results](https://github.com/Harsha-Karimikonda/mini-serve-rs/blob/main/docs/colab_cuda_kernels/validation_workflow.md#modal-a100-correctness-run-2026-11-23).
+Rust-native Qwen serving with Candle on CPU, Apple Metal, and NVIDIA CUDA. The engine supports continuous batching, prefix caching, and token streaming. CUDA builds offer opt-in physical KV-cache paging for decode. [A100 validation results](https://github.com/Harsha-Karimikonda/mini-serve-rs/blob/main/docs/colab_cuda_kernels/validation_workflow.md#modal-a100-correctness-run-2026-11-23)
 
 ### [GPU Collective Communication Fusion Analyzer](https://github.com/Harsha-Karimikonda/gpu_fusion_analyzer)
 
-Benchmarked three NCCL AllReduce strategies across 65 configurations on two NVIDIA H100s and repeated the sweep. With 4–32 tensors, packing beat separate calls through 8 MiB per tensor. At 16 MiB per tensor, separate calls were faster in both runs. [Raw measurements](https://github.com/Harsha-Karimikonda/gpu_fusion_analyzer/blob/main/results/benchmark-topology/raw.csv)
+Benchmarked three NCCL AllReduce strategies across 65 configurations on two NVIDIA H100s and repeated the sweep. For 4–32 tensors, packing beat separate calls through 8 MiB per tensor, and separate calls were faster at 16 MiB in both runs. [Raw measurements](https://github.com/Harsha-Karimikonda/gpu_fusion_analyzer/blob/main/results/benchmark-topology/raw.csv)
 
 ### [ONNX Image Prediction Server](https://github.com/Harsha-Karimikonda/onnx-server)
 
-A CPU-first image classifier with a browser UI and a FastAPI service backed by ONNX Runtime. The Docker Compose setup includes an INT8 EfficientNet-Lite4 model and ImageNet labels so you can run predictions locally.
+A FastAPI service for CPU image inference with ONNX Runtime, a bundled INT8 EfficientNet-Lite4 model, and a model registry with activation and rollback. In a local Apple silicon benchmark with eight concurrent clients, it reached **185 predictions/s**. [Benchmark setup and results](https://github.com/Harsha-Karimikonda/onnx-server#verify-and-measure)
 
-### [Pastry in Erlang](https://github.com/Harsha-Karimikonda/dosp_project_3)
+### [GPU Fleet Autopilot](https://github.com/Harsha-Karimikonda/GPU-Fleet-Autopilot)
 
-A University of Florida team project that implements the Pastry peer-to-peer routing protocol in Erlang. The simulator routes object lookups across peers and reports the average hop count for successful requests.
+An early-stage GPU fleet management project with a proposed Go core and Python ML components.
 
-## More work
+## Open source
 
+Contributed to Chonkie, a text-chunking library for retrieval pipelines. My merged changes added [Jina AI embeddings](https://github.com/feyninc/chonkie/pull/35) and fixed a [tokenizer serialization bug](https://github.com/feyninc/chonkie/pull/76).
+
+## Distributed systems and infrastructure
+
+- [Pastry in Erlang](https://github.com/Harsha-Karimikonda/dosp_project_3) — a team implementation of peer-to-peer routing that measures the average hop count for successful object lookups.
 - [Erlang/OTP Reddit API](https://github.com/Harsha-Karimikonda/dosp_project_4.2) — a team project with a `gen_server` backend and independent CLI clients that communicate over HTTP.
 - [HPC Job Scheduler](https://github.com/Harsha-Karimikonda/ads_project) — a discrete-event scheduler in Python with a custom AVL tree and indexed heap for job updates and cancellations.
-- [mini-inference-engine](https://github.com/Harsha-Karimikonda/mini-inference-engine) — an earlier lightweight LLM serving project.
-- [Chonkie](https://github.com/Harsha-Karimikonda/chonkie) — open-source work on text chunking and embedding tooling for retrieval pipelines.
 
-## Background
-
-Previously, I worked on ML deployment and inference at Gramener. I earned my BTech in Electronics and Communication Engineering from NIT Raipur and authored a Taylor & Francis book chapter on machine learning and VLSI.
+I earned my BTech in Electronics and Communication Engineering from NIT Raipur and authored a Taylor & Francis book chapter on machine learning and VLSI.
