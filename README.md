@@ -16,15 +16,15 @@ Rust-native Qwen serving with Candle on CPU, Apple Metal, and NVIDIA CUDA. The e
 
 ### [GPU Collective Communication Fusion Analyzer](https://github.com/Harsha-Karimikonda/gpu_fusion_analyzer)
 
-Benchmarked three NCCL AllReduce strategies across 65 configurations on two NVIDIA H100s and repeated the sweep. For 4–32 tensors, packing beat separate calls through 8 MiB per tensor, and separate calls were faster at 16 MiB in both runs. [Raw measurements](https://github.com/Harsha-Karimikonda/gpu_fusion_analyzer/blob/main/results/benchmark-topology/raw.csv)
+Benchmarked three NCCL AllReduce strategies across 65 configurations on two NVIDIA H100s. In the repeat run with eight 64 KiB tensors, median latency fell from **209.4 µs** for separate calls to **114.1 µs** with packed fusion and **37.4 µs** with preallocated contiguous storage. For 4–32 tensors, packing was faster through 8 MiB per tensor, and separate calls were faster at 16 MiB in both runs. [Raw measurements](https://github.com/Harsha-Karimikonda/gpu_fusion_analyzer/blob/main/results/benchmark-topology/raw.csv)
 
 ### [ONNX Image Prediction Server](https://github.com/Harsha-Karimikonda/onnx-server)
 
-A FastAPI service for CPU image inference with ONNX Runtime, a bundled INT8 EfficientNet-Lite4 model, and a model registry with activation and rollback. In a local Apple silicon benchmark with eight concurrent clients, it reached **185 predictions/s**. [Benchmark setup and results](https://github.com/Harsha-Karimikonda/onnx-server#verify-and-measure)
+A FastAPI service for CPU image inference with ONNX Runtime, a bundled INT8 EfficientNet-Lite4 model, and a model registry with activation and rollback. In a local Apple silicon benchmark with eight concurrent clients, it measured **182–185 predictions/s** at **51–52 ms p95 latency**. [Benchmark setup and results](https://github.com/Harsha-Karimikonda/onnx-server#verify-and-measure)
 
 ## Open source
 
-Contributed to Chonkie, a text-chunking library for retrieval pipelines. My merged changes added [Jina AI embeddings](https://github.com/feyninc/chonkie/pull/35) and fixed a [tokenizer serialization bug](https://github.com/feyninc/chonkie/pull/76).
+Contributed to Chonkie, a text-chunking library for retrieval pipelines. My merged changes added [Jina AI embeddings](https://github.com/feyninc/chonkie/pull/35) and fixed a [tokenizer serialization bug](https://github.com/feyninc/chonkie/pull/76). I also opened a [vLLM pull request](https://github.com/vllm-project/vllm/pull/56321) to optimize token assembly for n-gram speculative decoding.
 
 ## Distributed systems and infrastructure
 
