@@ -22,10 +22,6 @@ Benchmarked three NCCL AllReduce strategies across 65 configurations on two NVID
 
 A FastAPI service for CPU image inference with ONNX Runtime, a bundled INT8 EfficientNet-Lite4 model, and a model registry with activation and rollback. In a local Apple silicon benchmark with eight concurrent clients, it reached **185 predictions/s**. [Benchmark setup and results](https://github.com/Harsha-Karimikonda/onnx-server#verify-and-measure)
 
-### [GPU Fleet Autopilot](https://github.com/Harsha-Karimikonda/GPU-Fleet-Autopilot)
-
-An early-stage GPU fleet management project with a proposed Go core and Python ML components.
-
 ## Open source
 
 Contributed to Chonkie, a text-chunking library for retrieval pipelines. My merged changes added [Jina AI embeddings](https://github.com/feyninc/chonkie/pull/35) and fixed a [tokenizer serialization bug](https://github.com/feyninc/chonkie/pull/76).
